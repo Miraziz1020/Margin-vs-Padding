@@ -1,0 +1,56 @@
+body {
+    background-color: #2A5D5A;
+}
+
+.box1 {
+    width: 636px;
+    height: 116px;
+    margin: auto;
+    text-align: center;
+    background-color: #311313;
+    color   : white;
+}
+
+h1 {
+    font-size: 64px;
+    padding: 25px 0px 0px 0px;
+}
+
+.box2 {
+    width: 1000px;
+    height: 638px;
+    background-color: #000;
+    margin: auto;
+    border: 10px solid #FF0606;
+}
+
+.box3 {
+    width: 896px;
+    height: 548px;
+    margin: auto;
+   
+}
+
+.box4 {
+    width: 896px;
+    height: 259px;
+    background-color: #1FE8B7;
+    margin: 40px 0px 0px 0px;
+}
+
+.box5 {
+    width: 896px;
+    height: 259px;
+    background-color: #1FE8B7;
+}
+
+.box6 {
+    width: 817px;
+    height: 151px;
+    margin: 40px  ;
+}
+
+p {
+    font-size: 24px;
+    font-weight: bold;
+}
